@@ -1,0 +1,7 @@
+{
+  "artifactId" : "document-storage",
+  "status" : "SKIPPED",
+  "message" : "mockOptions.microserviceId and mockOptions.userEmail are required",
+  "endpointCount" : 0,
+  "generatedAt" : "2026-08-17T15:48:07.416532067Z"
+}
